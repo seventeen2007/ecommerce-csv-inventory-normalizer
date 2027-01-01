@@ -1,0 +1,5 @@
+Type,SKU,Name,Description,Regular price,Sale price,Currency,Stock,Categories,Images
+simple,notebook-a5,A5 Notebook,Recycled paper notebook.,£12.00,£9.60,GBP,35,Stationery,https://example.com/notebook.jpg
+simple,desk-lamp,Adjustable Desk Lamp,LED desk lamp.,£45.00,,GBP,4,Lighting,https://example.com/lamp.jpg
+variable,backpack-parent,Travel Backpack,Parent product.,,,GBP,,Bags,
+simple,,Sample without SKU,This row is rejected.,£10.00,,GBP,3,Misc,

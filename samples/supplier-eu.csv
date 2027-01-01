@@ -1,0 +1,7 @@
+Item Code;Product Name;Unit Price;Currency Code;Qty;Supplier Reference
+chair-01;Office Chair;1.299,00;EUR;6;EU-A
+bottle-02;Reusable Bottle;EUR 14,90;EUR;100;EU-B
+mug_001;Ceramic Mug;17,00;EUR;15;EU-C
+bad-price;Broken Price Product;call for quote;EUR;2;EU-D
+negative-stock;Negative Stock Product;8,00;EUR;-3;EU-E
+missing-stock;Linen Pouch;11,00;EUR;;EU-F

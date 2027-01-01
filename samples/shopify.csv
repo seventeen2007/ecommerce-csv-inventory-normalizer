@@ -1,0 +1,6 @@
+Handle,Title,Body (HTML),Vendor,Type,Variant SKU,Variant Price,Variant Compare At Price,Variant Inventory Qty,Variant Barcode,Image Src,Option1 Name,Option1 Value
+everyday-tee, Everyday Cotton Tee ,<p>Soft organic cotton.</p>,Northstar Apparel,Clothing, tee_black-m ,$24.00,$30.00,12,0012345678905,https://example.com/tee.jpg,Size,M
+everyday-tee,,,,,TEE-BLACK-L,$24.00,$30.00,8,0012345678912,,Size,L
+everyday-tee,,,,,,,,,,https://example.com/tee-back.jpg,,
+ceramic-mug,Ceramic Mug,A 350 ml ceramic mug.,Northstar Home,Home,mug 001,USD 18.50,,20,0012345678929,https://example.com/mug.jpg,Title,Default Title
+ceramic-mug,Ceramic Mug,A 350 ml ceramic mug.,Northstar Home,Home,MUG-001,18.50,,20,0012345678929,https://example.com/mug.jpg,Title,Default Title
