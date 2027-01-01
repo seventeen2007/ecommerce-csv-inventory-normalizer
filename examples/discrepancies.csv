@@ -1,0 +1,48 @@
+source,row,sku,severity,code,field,original,result,message
+samples/shopify.csv,4,,info,additional_image_skipped,image,https://example.com/tee-back.jpg,,Additional Shopify image-only row; only the primary product image is exported
+samples/supplier-eu.csv,1,,info,ignored_column,Supplier Reference,Supplier Reference,,Column is not mapped and was ignored
+samples/shopify.csv,2,TEE-BLACK-M,info,sku_normalized,sku,tee_black-m,TEE-BLACK-M,SKU formatting was normalized
+samples/shopify.csv,5,MUG-001,info,sku_normalized,sku,mug 001,MUG-001,SKU formatting was normalized
+samples/woocommerce.csv,2,NOTEBOOK-A5,info,sku_normalized,sku,notebook-a5,NOTEBOOK-A5,SKU formatting was normalized
+samples/woocommerce.csv,2,NOTEBOOK-A5,info,currency_converted,currency,9.60 GBP,12.19 USD,Converted using the supplied exchange rate
+samples/woocommerce.csv,3,DESK-LAMP,info,sku_normalized,sku,desk-lamp,DESK-LAMP,SKU formatting was normalized
+samples/woocommerce.csv,3,DESK-LAMP,info,currency_converted,currency,45.00 GBP,57.15 USD,Converted using the supplied exchange rate
+samples/woocommerce.csv,4,backpack-parent,info,woo_parent_skipped,type,,,WooCommerce variable parent has no standalone selling price; import its variations separately
+samples/woocommerce.csv,5,,error,missing_sku,sku,,,SKU is required
+samples/supplier-eu.csv,2,CHAIR-01,info,sku_normalized,sku,chair-01,CHAIR-01,SKU formatting was normalized
+samples/supplier-eu.csv,2,CHAIR-01,info,currency_converted,currency,1299.00 EUR,1402.92 USD,Converted using the supplied exchange rate
+samples/supplier-eu.csv,3,BOTTLE-02,info,sku_normalized,sku,bottle-02,BOTTLE-02,SKU formatting was normalized
+samples/supplier-eu.csv,3,BOTTLE-02,info,currency_converted,currency,14.90 EUR,16.09 USD,Converted using the supplied exchange rate
+samples/supplier-eu.csv,4,MUG-001,info,sku_normalized,sku,mug_001,MUG-001,SKU formatting was normalized
+samples/supplier-eu.csv,4,MUG-001,info,currency_converted,currency,17.00 EUR,18.36 USD,Converted using the supplied exchange rate
+samples/supplier-eu.csv,5,bad-price,error,invalid_price,price,call for quote,,Cannot parse price 'call for quote'
+samples/supplier-eu.csv,6,negative-stock,error,invalid_stock,stock,'-3,,"Stock must be a non-negative whole number, got '-3'"
+samples/supplier-eu.csv,7,MISSING-STOCK,info,sku_normalized,sku,missing-stock,MISSING-STOCK,SKU formatting was normalized
+samples/supplier-eu.csv,7,MISSING-STOCK,info,currency_converted,currency,11.00 EUR,11.88 USD,Converted using the supplied exchange rate
+samples/supplier-eu.csv,7,MISSING-STOCK,warning,missing_stock,stock,,,Stock is missing and remains blank
+samples/supplier.xlsx,2,TOWEL-01,info,sku_normalized,sku,towel-01,TOWEL-01,SKU formatting was normalized
+samples/supplier.xlsx,2,TOWEL-01,info,currency_converted,currency,16.75 SGD,12.40 USD,Converted using the supplied exchange rate
+samples/supplier.xlsx,3,TRAY-02,info,sku_normalized,sku,tray-02,TRAY-02,SKU formatting was normalized
+samples/supplier.xlsx,3,TRAY-02,info,currency_converted,currency,32.00 SGD,23.68 USD,Converted using the supplied exchange rate
+samples/shopify.csv,6,MUG-001,info,duplicate_identical,sku,MUG-001,samples/shopify.csv:5,Identical duplicate removed; retained row is shown in result
+samples/supplier-eu.csv,4,MUG-001,warning,duplicate_conflict,description,,A 350 ml ceramic mug.,Conflicting duplicate; result shows the value retained from samples/shopify.csv:5
+samples/supplier-eu.csv,4,MUG-001,warning,duplicate_conflict,brand,,Northstar Home,Conflicting duplicate; result shows the value retained from samples/shopify.csv:5
+samples/supplier-eu.csv,4,MUG-001,warning,duplicate_conflict,category,,Home,Conflicting duplicate; result shows the value retained from samples/shopify.csv:5
+samples/supplier-eu.csv,4,MUG-001,warning,duplicate_conflict,price,18.36,18.50,Conflicting duplicate; result shows the value retained from samples/shopify.csv:5
+samples/supplier-eu.csv,4,MUG-001,warning,duplicate_conflict,stock,15,20,Conflicting duplicate; result shows the value retained from samples/shopify.csv:5
+samples/supplier-eu.csv,4,MUG-001,warning,duplicate_conflict,barcode,,0012345678929,Conflicting duplicate; result shows the value retained from samples/shopify.csv:5
+samples/supplier-eu.csv,4,MUG-001,warning,duplicate_conflict,image,,https://example.com/mug.jpg,Conflicting duplicate; result shows the value retained from samples/shopify.csv:5
+samples/supplier-eu.csv,4,MUG-001,warning,duplicate_conflict,option1_name,,Title,Conflicting duplicate; result shows the value retained from samples/shopify.csv:5
+samples/supplier-eu.csv,4,MUG-001,warning,duplicate_conflict,option1_value,,Default Title,Conflicting duplicate; result shows the value retained from samples/shopify.csv:5
+samples/baseline.csv,0,TEE-BLACK-M,info,baseline_new,sku,,TEE-BLACK-M,Product is not present in the baseline
+samples/baseline.csv,0,TEE-BLACK-L,info,baseline_new,sku,,TEE-BLACK-L,Product is not present in the baseline
+samples/baseline.csv,0,MUG-001,warning,baseline_changed,price,16.00,18.50,Value differs from the baseline catalog
+samples/baseline.csv,0,MUG-001,warning,baseline_changed,stock,25,20,Value differs from the baseline catalog
+samples/baseline.csv,0,NOTEBOOK-A5,info,baseline_new,sku,,NOTEBOOK-A5,Product is not present in the baseline
+samples/baseline.csv,0,DESK-LAMP,info,baseline_new,sku,,DESK-LAMP,Product is not present in the baseline
+samples/baseline.csv,0,CHAIR-01,info,baseline_new,sku,,CHAIR-01,Product is not present in the baseline
+samples/baseline.csv,0,BOTTLE-02,info,baseline_new,sku,,BOTTLE-02,Product is not present in the baseline
+samples/baseline.csv,0,MISSING-STOCK,info,baseline_new,sku,,MISSING-STOCK,Product is not present in the baseline
+samples/baseline.csv,0,TOWEL-01,info,baseline_new,sku,,TOWEL-01,Product is not present in the baseline
+samples/baseline.csv,0,TRAY-02,info,baseline_new,sku,,TRAY-02,Product is not present in the baseline
+samples/baseline.csv,0,DISCONTINUED-01,warning,baseline_missing,sku,DISCONTINUED-01,,Baseline product is absent from the new valid catalog
