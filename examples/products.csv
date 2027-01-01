@@ -1,0 +1,11 @@
+sku,handle,title,description,brand,category,price,compare_at_price,currency,stock,barcode,image,tags,option1_name,option1_value
+TEE-BLACK-M,everyday-tee,Everyday Cotton Tee,Soft organic cotton.,Northstar Apparel,Clothing,24.00,30.00,USD,12,0012345678905,https://example.com/tee.jpg,,Size,M
+TEE-BLACK-L,everyday-tee,Everyday Cotton Tee,Soft organic cotton.,Northstar Apparel,Clothing,24.00,30.00,USD,8,0012345678912,https://example.com/tee.jpg,,Size,L
+MUG-001,ceramic-mug,Ceramic Mug,A 350 ml ceramic mug.,Northstar Home,Home,18.50,,USD,20,0012345678929,https://example.com/mug.jpg,,Title,Default Title
+NOTEBOOK-A5,a5-notebook,A5 Notebook,Recycled paper notebook.,,Stationery,12.19,15.24,USD,35,,https://example.com/notebook.jpg,,,
+DESK-LAMP,adjustable-desk-lamp,Adjustable Desk Lamp,LED desk lamp.,,Lighting,57.15,,USD,4,,https://example.com/lamp.jpg,,,
+CHAIR-01,office-chair,Office Chair,,,,1402.92,,USD,6,,,,,
+BOTTLE-02,reusable-bottle,Reusable Bottle,,,,16.09,,USD,100,,,,,
+MISSING-STOCK,linen-pouch,Linen Pouch,,,,11.88,,USD,,,,,,
+TOWEL-01,linen-kitchen-towel,Linen Kitchen Towel,,,,12.40,,USD,40,000012340001,,,,
+TRAY-02,wooden-serving-tray,Wooden Serving Tray,,,,23.68,,USD,0,000012340002,,,,
